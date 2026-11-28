@@ -3,7 +3,7 @@ schema_version: 1
 context:
   version: "1.0.0"
   lib_major_version: "${{ (version | split('.'))[0] }}"
-  build: 0
+  build: 1
 
 recipe:
   name: libiio-split

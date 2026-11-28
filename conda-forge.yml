@@ -1,7 +1,7 @@
 bot:
-  automerge: true
   abi_migration_branches:
-    - 'v0'
+  - v0
+  automerge: true
 build_platform:
   linux_ppc64le: linux_64
 conda_build:
